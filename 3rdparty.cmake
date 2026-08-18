@@ -96,7 +96,7 @@ if (NOT GENERATOR)
   # For example like this for MSVS 2022:
   # set(GENERATOR "Visual Studio 17 2022")
   # set(MSVC_TOOLSET "msvc-14.3")
-  message(FATAL_ERROR, "No suitable Visual Studio GENERATOR found.")
+  message(FATAL_ERROR "No suitable Visual Studio GENERATOR found.")
 endif()
 
 message("Creating 3rdparty library folder for ${GENERATOR} ${BUILD_ARCH}")
